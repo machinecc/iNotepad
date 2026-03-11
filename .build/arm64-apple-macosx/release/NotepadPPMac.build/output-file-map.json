@@ -1,0 +1,79 @@
+{
+  "": {
+    "dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/NotepadPPMac.d",
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/NotepadPPMac.o",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/master.swiftdeps"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/AppDelegate.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/AppDelegate.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/EditorViewController.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/EditorViewController.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/EditorViewController~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/EditorViewController.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/EditorViewController.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/FindBarView.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/FindBarView.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/FindBarView~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/FindBarView.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/FindBarView.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/LineNumberRulerView.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/LineNumberRulerView.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/LineNumberRulerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/LineNumberRulerView.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/LineNumberRulerView.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/MainWindowController.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/MainWindowController.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/MainWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/MainWindowController.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/MainWindowController.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SessionStore.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/SessionStore.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/SessionStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/SessionStore.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/SessionStore.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SyntaxHighlighter.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/SyntaxHighlighter.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/SyntaxHighlighter~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/SyntaxHighlighter.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/SyntaxHighlighter.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TabsViewController.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/TabsViewController.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/TabsViewController~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/TabsViewController.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/TabsViewController.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TextDocument.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/TextDocument.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/TextDocument~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/TextDocument.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/TextDocument.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/WorkspaceBrowserViewController.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/WorkspaceBrowserViewController.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/WorkspaceBrowserViewController~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/WorkspaceBrowserViewController.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/WorkspaceBrowserViewController.dia"
+  },
+  "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/main.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/main.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/main.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/main.dia"
+  },
+  "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/DerivedSources/resource_bundle_accessor.swift": {
+    "object": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/release/NotepadPPMac.build/resource_bundle_accessor.dia"
+  }
+}

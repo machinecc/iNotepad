@@ -1,0 +1,467 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+    "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac_NotepadPPMac.bundle/AppIcon.icns" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/Resources/AppIcon.icns"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac_NotepadPPMac.bundle/AppIcon.icns"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.NotepadPPMac-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/sources",
+      "importPath" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/EditorViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/FindBarView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/LineNumberRulerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/MainWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SessionStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SyntaxHighlighter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TabsViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TextDocument.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/WorkspaceBrowserViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<NotepadPPMac-arm64-apple-macosx26.0-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "NotepadPPMac",
+      "moduleOutputPath" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/Modules/NotepadPPMac.swiftmodule",
+      "objects" : [
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/AppDelegate.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/EditorViewController.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/FindBarView.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/LineNumberRulerView.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/MainWindowController.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/SessionStore.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/SyntaxHighlighter.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/TabsViewController.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/TextDocument.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/WorkspaceBrowserViewController.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/main.swift.o",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "NotepadPPMac_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "notepad__"
+      ],
+      "outputFileMapPath" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/EditorViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/FindBarView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/LineNumberRulerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/MainWindowController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/SessionStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/SyntaxHighlighter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/TabsViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/TextDocument.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/WorkspaceBrowserViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/Modules/NotepadPPMac.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/AppDelegate.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/EditorViewController.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/FindBarView.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/LineNumberRulerView.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/MainWindowController.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SessionStore.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SyntaxHighlighter.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TabsViewController.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TextDocument.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/WorkspaceBrowserViewController.swift",
+        "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/main.swift",
+        "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "NotepadPPMac" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "NotepadPPMac",
+      "-package-name",
+      "notepad__",
+      "-c",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/AppDelegate.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/EditorViewController.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/FindBarView.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/LineNumberRulerView.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/MainWindowController.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SessionStore.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SyntaxHighlighter.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TabsViewController.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TextDocument.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/WorkspaceBrowserViewController.swift",
+      "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/main.swift",
+      "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "NotepadPPMac_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "notepad__",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "NotepadPPMac" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/EditorViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/FindBarView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/LineNumberRulerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/MainWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SessionStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/SyntaxHighlighter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TabsViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/TextDocument.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/WorkspaceBrowserViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/Sources/NotepadPPMac/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/sources"
+    },
+    "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/iNotepad++-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/iNotepad++-entitlement.plist"
+    },
+    "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/iNotepad++.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/EditorViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/FindBarView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/LineNumberRulerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/MainWindowController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/SessionStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/SyntaxHighlighter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/TabsViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/TextDocument.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/WorkspaceBrowserViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/NotepadPPMac.build/resource_bundle_accessor.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/iNotepad++.product/Objects.LinkFileList"
+    },
+    "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/xin/Documents/notepad++/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}
